@@ -1,0 +1,5 @@
+# Copyrighted book files — never commit
+*.epub
+book/epub_fulltext.txt
+workspace-*.zip
+__pycache__/

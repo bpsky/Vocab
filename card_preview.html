@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Card preview — How to Talk to Anyone (light &amp; night mode)</title>
+<style>
+  body { font-family: Georgia, 'Noto Serif', serif; margin: 0; background: #f0ede4; color: #222; }
+  h1 { text-align: center; font-size: 20px; margin: 18px 0 4px; }
+  .sub { text-align: center; font-size: 13px; color: #7a7466; margin-bottom: 18px; }
+  .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; padding: 0 16px 24px; }
+  .col { width: 400px; }
+  .col h2 { font-size: 14px; text-align: center; color: #555; margin: 6px 0 10px; font-weight: normal; }
+  .cardframe { border-radius: 10px; padding: 22px 16px 18px; box-shadow: 0 6px 18px rgba(0,0,0,.18); min-height: 210px; }
+  .light { background: #fffdf7; }
+  .dark { background: #121216; }
+  /* card contents (mirror of the Anki template) */
+  .wrap { text-align: center; }
+  .chapter { font-size: 12px; color: #9a8f7d; margin-bottom: 8px; letter-spacing: .04em; }
+  .word { font-size: 34px; font-weight: 700; color: #1a1a2e; line-height: 1.25; }
+  .pron { font-size: 21px; color: #0f7a8a; margin-top: 8px; font-family: 'Noto Sans Devanagari', 'Mangal', sans-serif; }
+  .pos { font-size: 13px; color: #8a8a8a; margin-top: 5px; font-style: italic; }
+  hr { border: none; border-top: 1px solid #e6dfcc; margin: 14px 8px; }
+  .hindi { font-size: 25px; color: #0f4c5c; line-height: 1.55; text-align: center; font-family: 'Noto Sans Devanagari', 'Mangal', sans-serif; }
+  .meta { font-size: 11px; color: #a29b8a; margin-top: 12px; text-align: center; }
+  /* back-of-card extras */
+  .extras { text-align: left; max-width: 480px; margin: 10px auto 0; padding: 0 6px;
+            font-family: Georgia, 'Noto Serif', 'Noto Sans Devanagari', serif; }
+  .erow { margin: 7px 0; font-size: 15.5px; line-height: 1.5; color: #333; }
+  .lbl { font-size: 10.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+         color: #9a8f7d; display: block; margin-bottom: 1px; }
+  .syn { color: #1e6f50; }
+  .ant { color: #a04545; }
+  .ex  { color: #444; font-style: italic; }
+  .mn  { background: #f4efdf; border-left: 3px solid #c9a95c; border-radius: 0 8px 8px 0;
+         padding: 8px 10px; margin-top: 10px; font-size: 15px; line-height: 1.5; color: #5a4a25; }
+  .mn .lbl { color: #b0893a; margin-bottom: 2px; }
+  /* night overrides */
+  .dark .chapter { color: #8f8f96; }
+  .dark .word { color: #f2ede0; }
+  .dark .pron { color: #7fd0c9; }
+  .dark .pos { color: #9a9aa3; }
+  .dark .hindi { color: #8fd8c4; }
+  .dark .meta { color: #7c7c85; }
+  .dark hr { border-top-color: #33333b; }
+  .dark .erow { color: #cfcdc8; }
+  .dark .lbl { color: #8f8f96; }
+  .dark .syn { color: #86c9a8; }
+  .dark .ant { color: #d99090; }
+  .dark .ex  { color: #b9b7b1; }
+  .dark .mn  { background: #1d1b14; border-left-color: #8a6f35; color: #d8c48d; }
+  .dark .mn .lbl { color: #a98d4a; }
+  .note { max-width: 800px; margin: 0 auto 26px; font-size: 13.5px; color: #4a463c; line-height: 1.6; padding: 0 18px; }
+</style>
+</head>
+<body>
+  <h1>How to Talk to Anyone — card design</h1>
+  <div class="sub">English → Hindi vocabulary · Devanagari pronunciation · synonyms · antonyms · example · mnemonic · night mode ready</div>
+
+  <div class="note">
+    <b>Front:</b> English word + <b>हिन्दी उच्चारण</b> (pronunciation in Hindi) + part of speech.<br>
+    <b>Back:</b> Hindi meaning + <b>Synonyms</b> + <b>Antonyms</b> + <b>Example sentence</b> + <b>💡 Mnemonic</b> + part/chapter reference.<br>
+    Anki automatically switches to the dark card when your device is in dark mode / night mode.
+  </div>
+
+  <div class="row">
+    <div class="col">
+      <h2>☀️ Light mode</h2>
+      <div class="cardframe light">
+        <div class="wrap">
+          <div class="chapter">Ch 18</div>
+          <div class="word">resuscitate</div>
+          <div class="pron">रिससिटेट</div>
+          <div class="pos">verb</div>
+        </div>
+        <hr>
+        <div class="hindi">पुनर्जीवित करना<br>(यहाँ: बातचीत को फिर ज़िंदा करना)</div>
+        <div class="extras">
+          <div class="erow"><span class="lbl">Synonyms</span><span class="syn">revive, restore, resurrect</span></div>
+          <div class="erow"><span class="lbl">Antonyms</span><span class="ant">kill, extinguish</span></div>
+          <div class="erow"><span class="lbl">Example</span><span class="ex">She resuscitated the dying conversation with a question.</span></div>
+          <div class="mn"><span class="lbl">💡 Mnemonic</span>RE + SUS-CITATE — CPR for a flat-lining chat.</div>
+        </div>
+        <div class="meta">Part Two — How to Know What to Say After You Say “Hello”</div>
+      </div>
+    </div>
+    <div class="col">
+      <h2>🌙 Night mode</h2>
+      <div class="cardframe dark">
+        <div class="wrap">
+          <div class="chapter">Ch 18</div>
+          <div class="word">resuscitate</div>
+          <div class="pron">रिससिटेट</div>
+          <div class="pos">verb</div>
+        </div>
+        <hr>
+        <div class="hindi">पुनर्जीवित करना<br>(यहाँ: बातचीत को फिर ज़िंदा करना)</div>
+        <div class="extras">
+          <div class="erow"><span class="lbl">Synonyms</span><span class="syn">revive, restore, resurrect</span></div>
+          <div class="erow"><span class="lbl">Antonyms</span><span class="ant">kill, extinguish</span></div>
+          <div class="erow"><span class="lbl">Example</span><span class="ex">She resuscitated the dying conversation with a question.</span></div>
+          <div class="mn"><span class="lbl">💡 Mnemonic</span>RE + SUS-CITATE — CPR for a flat-lining chat.</div>
+        </div>
+        <div class="meta">Part Two — How to Know What to Say After You Say “Hello”</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col">
+      <div class="cardframe light">
+        <div class="wrap">
+          <div class="chapter">Ch 24</div>
+          <div class="word">cliché</div>
+          <div class="pron">क्लीशे</div>
+          <div class="pos">noun</div>
+        </div>
+        <hr>
+        <div class="hindi">घिसी-पिटी बात; रटा-रटाया कथन</div>
+        <div class="extras">
+          <div class="erow"><span class="lbl">Synonyms</span><span class="syn">platitude, stock phrase, banality</span></div>
+          <div class="erow"><span class="lbl">Antonyms</span><span class="ant">fresh phrase</span></div>
+          <div class="erow"><span class="lbl">Example</span><span class="ex">"Lovely weather" is the ultimate cliché.</span></div>
+          <div class="mn"><span class="lbl">💡 Mnemonic</span>CLICHÉ was the click of a printing plate — a phrase stamped out a million times.</div>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="cardframe dark">
+        <div class="wrap">
+          <div class="chapter">Ch 51</div>
+          <div class="word">obsequious</div>
+          <div class="pron">अब्सीक्वीअस</div>
+          <div class="pos">adj</div>
+        </div>
+        <hr>
+        <div class="hindi">चापलूस; खुशामदी</div>
+        <div class="extras">
+          <div class="erow"><span class="lbl">Synonyms</span><span class="syn">servile, fawning, groveling</span></div>
+          <div class="erow"><span class="lbl">Antonyms</span><span class="ant">assertive, dignified</span></div>
+          <div class="erow"><span class="lbl">Example</span><span class="ex">The obsequious clerk agreed with everything.</span></div>
+          <div class="mn"><span class="lbl">💡 Mnemonic</span>OB + SEQUI (follow) — following like a शक्की चापलूस shadow, bowing nonstop.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
